@@ -52,4 +52,4 @@ Whether you're dealing with a complex "Frankenstack" of tools or looking to impl
 
 [📬 Contact me](mailto:ryan@unchain3d.life) or [🔗 Connect on LinkedIn](https://www.linkedin.com/in/ryanleusch)
 
-**Company Website**: [UNCHAIN#ED](https://unchain3d.life)
+**Company Website**: [UNCHAIN3D](https://unchain3d.life)
