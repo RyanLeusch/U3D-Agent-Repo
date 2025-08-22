@@ -1,55 +1,51 @@
 # 🧠 AI Agent Portfolio
 
-Welcome to my AI agent showcase! I'm Ryan Leusch, founder of UNCHAIN3D, where I help businesses harness the power of AI to get found fast, attract more customers, and grow their operations. With certifications in Google AI Essentials and Generative AI Fundamentals, I specialize in creating human-centered AI solutions that actually work for real businesses.
+Welcome to my AI agent ecosystem! I'm Ryan Leusch, founder of UNCHAIN3D, where I help businesses break free from their "Frankenstack" of disconnected tools and embrace human-centered AI solutions. With certifications in Google AI Essentials and Generative AI Fundamentals, I specialize in creating AI agents that actually make sense for real businesses.
 
 ---
 
 ## 🚀 Featured AI Agents
 
-### test1  
-**Description**: This awesome AI agent represents the cutting-edge of accessible, human-centered artificial intelligence that I'm passionate about building.
+### tBrand kit Persona Agent  
+**Description**: A specialized brandkit and persona development agent designed to help businesses clone and scale their unique brand voice and personality across all client interactions.
 
-**Use Case**: Perfect for businesses looking to implement their first AI solution or enhance existing workflows with intelligent automation.
+**Use Case**: Perfect for agencies and consultants who need to maintain consistent brand messaging across multiple client projects, or businesses looking to systematically define and deploy their brand persona at scale.
 
 **Key Features:**
-- User-friendly interface designed for non-technical users
-- Scalable architecture that grows with your business
-- Human-centered design principles
-- Integration-ready for existing business systems
+- Brand voice analysis and replication
+- Persona development and refinement
+- Client-specific brand adaptation
+- Scalable brand consistency tools
+- Voice and tone optimization
 
-[🔗 Try it out](https://unchain3d.life)
-
----
-
-## 📖 About Me
-
-I'm Ryan Leusch, a technology innovator and AI specialist with a passion for making advanced technology accessible to everyone. As the founder of UNCHAIN3D, I've dedicated my career to helping businesses navigate the complex world of AI and automation.
-
-**My Background:**
-- **Founder & CEO** at UNCHAIN3D
-- **Certified AI Professional** with credentials from Google and Databricks
-- **Blockchain & Metaverse Expert** with certifications from Blockchain Council
-- **Published Author** on AI, business automation, and emerging technologies
-
-I believe that AI should enhance human capabilities, not replace them. My approach focuses on creating "quality training data for AI that starts with the human membrane" - ensuring that technology serves people, not the other way around.
-
-**My Mission:**
-To help businesses break free from their "Frankenstack" of disconnected tools and embrace unified, intelligent solutions that actually drive growth and efficiency.
+[🔗 Try it out](https://github.com/RyanLeusch/U3D-Agent-Repo)
 
 ---
 
-## 📬 Contact Me
+## 🎯 About Me
 
-Ready to transform your business with AI? I specialize in:
+I'm passionate about making AI accessible and human-centered. As someone who's been deep in the trenches of Web3, metaverse development, and now AI automation, I've seen firsthand how technology can either liberate or complicate business operations.
 
+My mission is simple: **Help businesses get found fast, attract more customers, and grow** - without the complexity of managing multiple disconnected tools. I believe the future of AI is about creating seamless, integrated solutions that actually solve real problems.
+
+**My Expertise:**
+- **AI Agent Development** - Building custom agents that integrate with your existing workflow
+- **Business Process Automation** - Eliminating the "Frankenstack" problem with unified AI solutions  
+- **Human-Centered AI Design** - Creating AI that enhances rather than replaces human creativity
+- **Web3 & Metaverse Integration** - Bridging traditional business with emerging technologies
+
+---
+
+## 📞 Contact Me
+
+Ready to ditch your Frankenstack and embrace integrated AI solutions? Let's build something that actually works for your business.
+
+**I specialize in:**
 - **Custom AI agent development**
-- **Business process automation**
-- **AI strategy consulting**
-- **Metaverse and Web3 integration**
-- **Human-centered AI implementation**
+- **Business workflow automation** 
+- **Brand persona scaling systems**
+- **Human-centered AI implementations**
 
-Whether you're dealing with a complex "Frankenstack" of tools or looking to implement your first AI solution, I'm here to help you navigate the future of business technology.
+[📬 Contact me](http://contactryan.world) or [DM me on LinkedIn](https://www.linkedin.com/in/ryanleusch)
 
-[📬 Contact me](mailto:ryan@unchain3d.life) or [🔗 Connect on LinkedIn](https://www.linkedin.com/in/ryanleusch)
-
-**Company Website**: [UNCHAIN3D](https://unchain3d.life)
+*"AI Geek, No One Gives a Shit. Explain if You Must"* - That's my philosophy. I make complex AI simple and useful.
