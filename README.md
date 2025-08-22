@@ -50,6 +50,6 @@ Ready to transform your business with AI? I specialize in:
 
 Whether you're dealing with a complex "Frankenstack" of tools or looking to implement your first AI solution, I'm here to help you navigate the future of business technology.
 
-[📬 Contact me](mailto:contact@unchain3d.life) or [🔗 Connect on LinkedIn](https://www.linkedin.com/in/ryanleusch)
+[📬 Contact me](mailto:ryan@unchain3d.life) or [🔗 Connect on LinkedIn](https://www.linkedin.com/in/ryanleusch)
 
-**Company Website**: [contactryan.world](http://contactryan.world)
+**Company Website**: [UNCHAIN#ED](https://unchain3d.life)
