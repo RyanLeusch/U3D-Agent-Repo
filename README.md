@@ -1,51 +1,72 @@
 # 🧠 AI Agent Portfolio
 
-Welcome to my AI agent ecosystem! I'm Ryan Leusch, founder of UNCHAIN3D, where I help businesses break free from their "Frankenstack" of disconnected tools and embrace human-centered AI solutions. With certifications in Google AI Essentials and Generative AI Fundamentals, I specialize in creating AI agents that actually make sense for real businesses.
+Welcome to my AI agent showcase! I'm Ryan Leusch, founder of UNCHAIN3D, where I help businesses harness the power of AI to get found fast, attract more customers, and grow. With certifications in Google AI Essentials and a passion for making AI accessible and human-centered, I've developed specialized agents that solve real business problems without the complexity of traditional "Frankenstacks."
 
 ---
 
 ## 🚀 Featured AI Agents
 
-### tBrand kit Persona Agent  
-**Description**: A specialized brandkit and persona development agent designed to help businesses clone and scale their unique brand voice and personality across all client interactions.
+### Brand Kit Persona Agent  
+**Description**: A specialized AI agent designed for cloning and replicating client brand personalities and voice across all communications and marketing materials.
 
-**Use Case**: Perfect for agencies and consultants who need to maintain consistent brand messaging across multiple client projects, or businesses looking to systematically define and deploy their brand persona at scale.
+**Use Case**: Perfect for agencies and consultants who need to maintain consistent brand voice across multiple client accounts, or businesses looking to systematize their brand messaging while preserving their unique personality.
 
 **Key Features:**
 - Brand voice analysis and replication
-- Persona development and refinement
-- Client-specific brand adaptation
-- Scalable brand consistency tools
-- Voice and tone optimization
+- Personality trait mapping
+- Consistent messaging across platforms
+- Client-specific customization
+- Scalable brand management
 
-[🔗 Try it out](https://github.com/RyanLeusch/U3D-Agent-Repo)
-
----
-
-## 🎯 About Me
-
-I'm passionate about making AI accessible and human-centered. As someone who's been deep in the trenches of Web3, metaverse development, and now AI automation, I've seen firsthand how technology can either liberate or complicate business operations.
-
-My mission is simple: **Help businesses get found fast, attract more customers, and grow** - without the complexity of managing multiple disconnected tools. I believe the future of AI is about creating seamless, integrated solutions that actually solve real problems.
-
-**My Expertise:**
-- **AI Agent Development** - Building custom agents that integrate with your existing workflow
-- **Business Process Automation** - Eliminating the "Frankenstack" problem with unified AI solutions  
-- **Human-Centered AI Design** - Creating AI that enhances rather than replaces human creativity
-- **Web3 & Metaverse Integration** - Bridging traditional business with emerging technologies
+[🔗 Try it out](https://app.mindstudio.ai/agents/brandkitpersonaagent-c7584f46/run)
 
 ---
 
-## 📞 Contact Me
+### YouTube Video & Comments Summarizer
+**Description**: An intelligent agent that analyzes YouTube videos and their comment sections to provide comprehensive summaries and insights from both content and audience reactions.
 
-Ready to ditch your Frankenstack and embrace integrated AI solutions? Let's build something that actually works for your business.
+**Use Case**: Ideal for content creators, marketers, and researchers who need to quickly understand video content and audience sentiment without watching entire videos or scrolling through hundreds of comments.
 
-**I specialize in:**
+**Key Features:**
+- Video content summarization
+- Comment sentiment analysis
+- Key insight extraction
+- Audience reaction patterns
+- Time-saving content analysis
+- Trend identification from discussions
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/bcsummarize-youtube-video-and-comments-df783860/run)
+
+---
+
+## 📖 About Me
+
+I'm Ryan Leusch, a technology innovator with deep expertise in AI, blockchain, and the metaverse. As the founder of UNCHAIN3D, I'm passionate about making advanced technology accessible and human-centered. 
+
+My journey spans from being a Certified Metaverse Developer and NFT Expert to earning Google AI Essentials certification. I believe in cutting through the technical jargon to deliver solutions that actually work for real businesses.
+
+**My Philosophy**: "AI Geek, No One Gives a Shit. Explain if You Must" - I focus on practical AI implementations that solve actual problems rather than impressive-sounding complexity.
+
+**Expertise Areas:**
+- AI agent development and deployment
+- Brand voice replication and automation  
+- Content analysis and summarization
+- Business process automation
+- Metaverse and Web3 integration
+
+---
+
+### 🤝 Let's Work Together
+
+Ready to escape your "Frankenstack" of disconnected tools? I specialize in creating custom AI agents that integrate seamlessly into your workflow.
+
+**I can help you with:**
 - **Custom AI agent development**
-- **Business workflow automation** 
-- **Brand persona scaling systems**
-- **Human-centered AI implementations**
+- **Brand voice automation**
+- **Content analysis and insights**
+- **Business process optimization**
+- **AI strategy and implementation**
 
-[📬 Contact me](http://contactryan.world) or [DM me on LinkedIn](https://www.linkedin.com/in/ryanleusch)
+[📬 Contact me](http://contactryan.world) or [Connect on LinkedIn](https://www.linkedin.com/in/ryanleusch)
 
-*"AI Geek, No One Gives a Shit. Explain if You Must"* - That's my philosophy. I make complex AI simple and useful.
+*"The Future of AI Is Now Accessible and Human-Centered"*
